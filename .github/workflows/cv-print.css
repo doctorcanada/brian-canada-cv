@@ -1,0 +1,26 @@
+@page {
+  size: Letter;
+  margin: 0.8in;
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font: 9pt Arial, "Liberation Sans";
+  }
+}
+
+body {
+  font: 10.5pt/1.4 Arial, "Liberation Sans";
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: inherit;
+  break-after: avoid;
+}
+
+.open-date {
+  white-space: nowrap;
+}
+
+a {
+  color: #174c76;
+}

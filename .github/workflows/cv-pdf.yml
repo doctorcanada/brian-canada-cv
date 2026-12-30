@@ -1,0 +1,32 @@
+name: Build CV PDF
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pdf:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Pandoc and WeasyPrint
+        run: |
+          brew install pandoc weasyprint poppler
+          brew install --cask font-liberation
+
+      - name: Convert Markdown to PDF
+        run: make pdf
+
+      - name: Save PDF with this workflow run
+        uses: actions/upload-artifact@v4
+        with:
+          name: BrianCanada-CV
+          path: build/BrianCanada-CV.pdf
+          if-no-files-found: error
