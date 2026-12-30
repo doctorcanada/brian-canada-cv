@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   pdf:
@@ -50,3 +50,23 @@ jobs:
           name: BrianCanada-CV
           path: build/BrianCanada-CV.pdf
           if-no-files-found: error
+
+      - name: Publish the current main branch PDF
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [ "$head_sha" != "$GITHUB_SHA" ]; then
+            echo "A newer commit is on main. Skipping this release."
+            exit 0
+          fi
+          tag="cv-$GITHUB_SHA"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "This commit already has a release."
+            exit 0
+          fi
+          gh release create "$tag" build/BrianCanada-CV.pdf \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Brian Canada — Curriculum Vitae" \
+            --notes "PDF generated from the Markdown CV."
