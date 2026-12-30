@@ -24,6 +24,26 @@ jobs:
       - name: Convert Markdown to PDF
         run: make pdf
 
+      - name: Verify open-ended dates stay on one line
+        shell: python3 {0}
+        run: |
+          import re
+          import subprocess
+          from collections import Counter
+          from pathlib import Path
+
+          source = Path("BrianCanada-LongFormCV.md").read_text(encoding="utf-8")
+          rendered = subprocess.check_output(
+              ["pdftotext", "-layout", "build/BrianCanada-CV.pdf", "-"],
+              encoding="utf-8",
+          )
+          date = re.compile(r"\b\d{4}—\.")
+          expected = Counter(date.findall(source))
+          missing = expected - Counter(date.findall(rendered))
+          if missing:
+              raise SystemExit(f"Split or missing open-ended dates: {dict(missing)}")
+          print(f"Verified {sum(expected.values())} intact open-ended dates.")
+
       - name: Save PDF with this workflow run
         uses: actions/upload-artifact@v4
         with:
