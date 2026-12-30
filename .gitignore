@@ -1,0 +1,23 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Editor backups and swap files
+*~
+*.swp
+*.swo
+
+# Pandoc exports
+/build/
+/BrianCanada-LongFormCV.pdf
+/BrianCanada-LongFormCV.docx
+/BrianCanada-LongFormCV.html
+
+# LaTeX intermediate files for PDF builds
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
