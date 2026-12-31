@@ -41,7 +41,7 @@ As the USCB institutional co-PI for the National Science Foundation (NSF) EPSCoR
 
 Collaborated with key USCB administrators to develop an accelerated learning path in which upper-division students in the B.S. CSCI program may take up to 12 credits of 500-level coursework that could fulfill B.S. requirements and be carried over into the M.S. CSCI program, enabling the possibility of completing M.S. degree requirements in as little as one year following graduation from the B.S. program
 
-Spearheaded the creation of, and/or led implementation of goals for, memoranda of understanding (MOUs) between USCB and local secondary schools (for dual enrollment) as well as international partner universities (for "2+2" and related transfer programs); traveled to India in September 2022 to visit several new prospective partner universities, with a number of transfer agreements now in progress; of note: these efforts played a key role in USCB being awarded the 2023 Excellence & Innovation Award for International Education from the American Association of State Colleges and Universities (AASCU)
+Spearheaded the creation of, and/or led implementation of goals for, memoranda of understanding (MOUs) between USCB and local secondary schools (for dual enrollment) as well as international partner universities (for "2+2" and related transfer programs); traveled to India in September 2022 to visit prospective partner universities and explore additional international transfer and articulation agreements; of note: these efforts played a key role in USCB being awarded the 2023 Excellence & Innovation Award for International Education from the American Association of State Colleges and Universities (AASCU)
 
 Oversaw departmental adoption of Accreditation Board for Engineering and Technology (ABET) student learning outcomes (SLOs) for the B.S. ISAT and CSCI programs, as part of longer-term plans for ABET accreditation of these programs
 
@@ -53,7 +53,7 @@ Worked with USCB's Office of Institutional Effectiveness to prepare a successful
 
 - Making several curriculum changes to ensure that all M.S. CSCI students, regardless of program option (thesis, project, or coursework) would be properly exposed to the literature of the discipline as well as appropriate professional practices
 
-Assisted in the development and rollout of USCB's new cybersecurity academic program, implemented as a Concentration in Cybersecurity for the B.S. ISAT major, as a key responsibility for USCB in its role as a primary educational partner for the South Coast Cyber Center consortium, dedicated to cybersecurity workforce development in the Beaufort area; led efforts in curriculum mapping to help identify existing and new courses needed for USCB to be designated as a Center of Academic Excellence in Cyber Defense (CAE-CD) by NSA/DHS
+Assisted in the development and rollout of USCB’s Concentration in Cybersecurity within the B.S. Information Science and Technology program, supporting USCB’s role as a primary educational partner in the South Coast Cyber Center consortium. From 2021 to 2023, helped plan, implement, and launch USCB’s cybersecurity laboratory at 1100 Boundary Street in Beaufort, SC. Led departmental efforts to align the cybersecurity curriculum with National Security Agency (NSA) Knowledge Units and requirements for National Center of Academic Excellence in Cyber Defense (CAE-CD) designation. Submitted USCB’s formal intent to apply in November 2026, resulting in assignment to Program of Study (PoS) validation Cycle 29, beginning January 2027.
 
 As USCB Faculty Senate Chair from 2021-23, key accomplishments included:
 
@@ -63,7 +63,7 @@ As USCB Faculty Senate Chair from 2021-23, key accomplishments included:
 
 - Overseeing the successful internal faculty approval of numerous revisions to the USCB Faculty Manual as well as the election of USCB's first delegation to the new USC System Faculty Leadership Council (SFLC), a contingent of USC system faculty dedicated to ensuring shared governance across all system campuses
 
-As part of a longer-term plan to implement new interdisciplinary academic programs at USCB, co-developed two new interdisciplinary courses at USCB and piloted their instruction, including Introduction to Digital Humanities (Fall 2021, co-taught with Interdisciplinary Studies professor Dr. Erin McCoy) and Agile Practices in Video Game Production (Fall 2022 and Fall 2023, co-taught with Media Arts professor Jim Sidletsky)
+Co-developed and piloted two courses as part of USCB’s plan to expand interdisciplinary programs: Introduction to Digital Humanities with Dr. Erin McCoy (Fall 2021) and Agile Practices in Video Game Production with Prof. Jim Sidletsky (Fall 2022). In April 2025, the Faculty Senate approved our proposal to give the game production course permanent cross-listed course numbers.
 
 Contributed, at least indirectly, to significant improvements in retention for the Computational Science program (for example, 80% retention of Fall 2020 computational science cohort for Fall 2021, representing the program's highest fall-to-fall retention in the past seven years and an improvement from 58.8% the previous year); of note, Fall 2023 undergraduate enrollment in USCB's computing majors is up more than 20% from Fall 2022 and is now at its highest level ever (120 students)
 
@@ -73,7 +73,7 @@ Implemented a data-driven, machine learning approach to plan for and execute a s
 
 Assisted USCB's development office in cultivating relationship with former IBM executive, Mr. Walter Schymik, who ultimately provided USCB with a \$545,000 endowment earmarked for supporting new initiatives in computer science and hospitality management
 
-Materially contributed to the preparation of a “concept paper” (essentially a “pre-proposal”) for NSF’s new Regional Innovation Engines grant program, chiefly to ensure proper emphasis on integrating DEIA initiatives into both the intellectual merits and broader impacts of the planned proposal; this concept paper was deemed meritorious by NSF and enabled USCB to apply for a Type-1 (Planning) grant, which was approved in 2023 for \$1 million in funding; am currently serving on the funded project's committee for implementing DEIA-related project objectives
+Materially contributed to the preparation of a “concept paper” (essentially a “pre-proposal”) for NSF’s new Regional Innovation Engines grant program, chiefly to ensure proper emphasis on integrating DEIA initiatives into both the intellectual merits and broader impacts of the planned proposal; this concept paper was deemed meritorious by NSF and enabled USCB to apply for a Type-1 (Planning) grant, which was approved in 2023 for \$1 million in funding; am currently serving on the funded project's committee for implementing DEIA-related project objectives. In 2024, drafted the workforce development section of the NSF Regional Innovation Engines Type II preliminary proposal, outlining plans for a 12-credit undergraduate certificate, industry partnerships, and hands-on training in maritime cybersecurity at USCB.
 
 ## Experiences and Appointments:
 
@@ -127,7 +127,7 @@ M.S. Project Major Advisor for G. Asher Olivetti, M.S. Computational Science stu
 
 M.S. Project Committee Member for John Hiers, M.S. Computational Science student, USCB Summer 2023 Graduating Class (*expected*). Project report title: TBD
 
-Co-Instructor for CSCI B409 / ARTS B395: Agile Practices in Video Game Development (team-taught course, with Prof. Jim Sidletsky), University of South Carolina Beaufort, 2022—.
+Co-Instructor for CSCI B479 / MART B479 (formerly CSCI B409 / ARTS B395): Agile Practices in Video Game Production (team-taught with Prof. Jim Sidletsky), University of South Carolina Beaufort, every fall since 2022.
 
 M.S. Thesis Committee Member for Dick Herrin, M.S. Computational Science student, USCB Fall 2021 Graduating Class (degree awarded posthumously). Thesis title: Collateral Data Quality of IoT Sensor-Generated Data
 
@@ -313,6 +313,8 @@ Cheng, K.C., Clark, D.P., Thomas, G.K., Canada, B.A., Peckins, S., Cheng, A.M., 
 
 ## Scholarship & Creative Activity -- Refereed/invited publications, conference papers, presentations, and exhibits:
 
+Canada, B.A., A Review and Discussion of Matt Ruff’s *88 Names*, invited presentation and facilitated book discussion for the Friends of the Beaufort County Library “Books Sandwiched In” series, Beaufort, SC, March 2024.
+
 Canada, B.A., Using Video Games to Breathe New Life into Public Domain Musical Works, 2022 Game Sound Conference (GameSoundCon), Los Angeles, CA, October 2022. Accepted for oral presentation and panel discussion. *\[Note: An earlier version of this presentation was originally accepted for presentation and panel discussion at the 2020 Popular Culture Association-American Cultural Association (PCAACA) National Conference in Philadelphia, PA, but the event was canceled due to COVID-19. I did not resubmit to PCAACA, and I eventually reworked the presentation for submission to the 2022 Game Sound Conference instead\]*
 
 Canada, B.A., The Lowcountry Rendered in Low Resolution. "Virtually Speaking" Speaker Series, Morris Center for Lowcountry Heritage, Ridgeland, SC, September 2021. \[Invited; presented virtually\]
@@ -420,6 +422,14 @@ Technical Report CMU-RI-TR-08-08, Robotics Institute, Carnegie Mellon University
 
 ## Scholarship & Creative Activity -- Mentored student presentations:
 
+Jadhav, K., Pandya, B., Canada, B.A. (Faculty Mentor), PublicPoint: Prototyping a Database-Driven Web App for Enabling Community Engagement, USCB Student Research and Scholarship Day, Bluffton, SC, April 2024.
+
+LaBorde, K., Canada, B.A. (Faculty Mentor), A DADAism In War, USCB Student Research and Scholarship Day, Bluffton, SC, April 2024. \[Selected for award in the SRSD 2024 Innovations & Applications poster category\]
+
+Valvo, R., Martin, M., with Canada, B.A. and Sidletsky, J. (Faculty Mentors), What is Wrong with My Professor?: An Exploration of Agile Practices in Video Game Production, USCB Student Research and Scholarship Day, Bluffton, SC, April 2024. \[Selected for award in the SRSD 2024 Innovations & Applications poster category\]
+
+Felix, B., Canada, B.A. (Faculty Mentor), Getting Hired to Produce Video Game Art: Lessons from a Recent USCB Graduate, Beaufort International Film Festival Film & Digital Media Symposium, Beaufort, SC, February 2024.
+
 Chaudhary, E., Canada, B.A. (Faculty Mentor), Manananggal \- Sasha's Resolve, USCB Student Research and Scholarship Day, Bluffton, SC, April 2023.
 
 Cooper, C., Dirisipamu, N., Hagenauer, C., Johnson, T., Kurz, M., Martinez, M., Stiltner, Z., Plaag, E. (External Consultant), Sidletsky, J., (Faculty Co-Mentor), Cavanagh, K. (Faculty Co-Mentor), Canada, B.A. (Faculty Mentor), Barnwell Tabby House Exploration: Using Virtual Reality to Make Historic Structures More Accessible, USCB Student Research and Scholarship Day, Bluffton, SC, April 2023. \[2nd Place winner in the Innovations / Applications Poster Category; demo available at [https://sidequestvr.com/app/16345/barnwell-tabby-house-exploration](https://sidequestvr.com/app/16345/barnwell-tabby-house-exploration)\]
@@ -525,6 +535,8 @@ Advisory Board Member and Paid Collaborator, Exploring the Roots of Freedom: Aug
 
 ## Acknowledgements in Published Works:
 
+Acknowledged in: Deitel, P., & Deitel, H. (2025). *Java How to Program: An Objects-Natural Approach* (12th ed.). Pearson. \[For the 2024 technical and editorial review listed under Service Activities – Academic / Professional Community. See [Preface, p. lxiii](https://deitel.com/wp-content/uploads/2025/03/java-how-to-program-12-e-preface.pdf#page=37).\]
+
 Acknowledged in: Montie, E. W., Hoover, M., Kehrer, C., Yost, J., Brenkert, K., O’Donnell, T., & Denson, M. R. (2017). Acoustic monitoring indicates a correlation between calling and spawning in captive spotted seatrout (Cynoscion nebulosus). *PeerJ*, 5, e2944. \[Online at [http://doi.org/10.7717/peerj.2944](http://doi.org/10.7717/peerj.2944)\]
 
 ## Media Appearances and Interviews:
@@ -604,7 +616,19 @@ Web Development Consulting, Rock Ridge Music, Newark, NJ, 2004-12.
 
 ## Service Activities – University / Department:
 
+Member, Provost’s AI Advisory Committee, University of South Carolina Beaufort, 2024. Contributed to the development of institutional policies and guidelines for the responsible use of artificial intelligence in the classroom.
+
+Invited departmental representative, USCB Computational Science Alumni Reunion and Networking Event, organized by the USCB Office of Advancement, Edmund’s Oast, Charleston, SC, March 2024. \[Assisted with event promotion and alumni outreach.\]
+
+Member, Commencement Stage Party, University of South Carolina Beaufort, 2023—. \[Participated as M.S. Computational Science Program Coordinator, assisting with the hooding of graduating students in the program.\]
+
+Member, Faculty Library Committee, University of South Carolina Beaufort, 2023–2026.
+
+MASTERY, U.S. Department of Education Teacher Quality Partnership (TQP) grant, University of South Carolina Beaufort, 2022–2024. \[Assisted with submission documentation in 2022, represented the Department of Computer Science and Mathematics on the grant management team in 2023–2024, and advised on curriculum requirements for the proposed 4+1 Master of Arts in Teaching pathway in secondary mathematics.\]
+
 Member, USCB Delegation to USC System Faculty Leadership Council, University of South Carolina, 2022-23.
+
+Member, Commencement Stage Party, University of South Carolina Beaufort, 2021–2023. \[Participated as Faculty Senate Chair.\]
 
 Faculty Senate Chair, University of South Carolina Beaufort, 2021-23.
 
@@ -622,11 +646,11 @@ Member, Diversity, Equity, and Inclusion (DEI) Planning Committee, University of
 
 Nomenclator for USCB "Drive-Thru Celebrations" (held in lieu of USCB's commencement exercises during the COVID-19 pandemic), 2020.
 
-USCB faculty member chiefly responsible for seeking CAE-CD (Center of Academic Excellence in Cyber Defense) certification for forthcoming cybersecurity academic program, 2019–.
+Faculty lead for USCB’s pursuit of National Center of Academic Excellence in Cyber Defense (CAE-CD) designation, 2019—.
 
 Member, Vice Chancellor of Business, Finance, and Information Technology Search Committee, University of South Carolina Beaufort, 2019.
 
-Member, Promotion and Tenure Committee, University of South Carolina Beaufort, 2017–2018, 2019—.
+Member, Promotion and Tenure Committee, University of South Carolina Beaufort, 2017—.
 
 Member, Academic Master Plan Committee, University of South Carolina Beaufort, 2018–2019.
 
@@ -654,7 +678,7 @@ Organizer (with Faculty Library Committee), Workshop on Open Educational Resourc
 
 Co-Developer (with G. Flowers, J. Dai), USCB Library Website Online Form for Faculty Purchase Requests, 2016.
 
-Chair, Faculty Library Committee, University of South Carolina Beaufort, 2016—.
+Chair, Faculty Library Committee, University of South Carolina Beaufort, 2016–2019.
 
 Invited Faculty Participant, "Faculty Are People Too" Panel Discussion, USCB Office of Student Services / Student Success Center, 2016.
 
@@ -676,7 +700,7 @@ Attendee and Student Transportation/Reduced-Cost Attendance Organizer, USCB Comp
 
 Administrator, USCB Computational Science Job Postings Facebook Group, 2015—.
 
-Academic Advisor (Official Capacity) to Computational Science Students, University of South Carolina Beaufort, 2015—.
+Academic Advisor to Computational Science (CSCI) and Information Science and Technology (ISAT) students, University of South Carolina Beaufort, 2015—.
 
 Co-Organizer, Activity Leader, and Poster Designer, "Discover and Celebrate Computational Science" Fall Kick-Off Event, 2014-15.
 
@@ -684,8 +708,7 @@ Résumé/Interview Workshop Presenter and "Ad Hoc Career Services Director" (Car
 
 Graphic Designer & Web Developer, USCB Marketing Toolbox, University of South Carolina Beaufort, 2013.
 
-Promotional Material (Poster and Mobile App) Developer, Webmaster, and Database Administrator, Student Research and Scholarship Day (SRSD) Committee, University of South Carolina Beaufort, 2012—. \[Website online at: [http://researchday.uscb.edu](http://researchday.uscb.edu); Android app available at: [https://play.google.com/store/apps/details?id=edu.uscb.bcanada.uscbresearchday](https://play.google.com/store/apps/details?id=edu.uscb.bcanada.uscbresearchday)  
-iOS app available at: [https://itunes.apple.com/us/app/uscb-research-day/id984997291?ls=1\&mt=8](https://itunes.apple.com/us/app/uscb-research-day/id984997291?ls=1&mt=8)\]
+Webmaster, Database Administrator, Mobile Application Developer, and Promotional Poster Designer, Student Research and Scholarship Day (SRSD) Committee, University of South Carolina Beaufort, 2012—. \[Website online at: [http://researchday.uscb.edu](http://researchday.uscb.edu); Android app available at: [https://play.google.com/store/apps/details?id=edu.uscb.bcanada.uscbresearchday](https://play.google.com/store/apps/details?id=edu.uscb.bcanada.uscbresearchday); iOS app available at: [https://itunes.apple.com/us/app/uscb-research-day/id984997291?ls=1\&mt=8](https://itunes.apple.com/us/app/uscb-research-day/id984997291?ls=1&mt=8)\]
 
 * *Of special note:* I was primarily responsible for developing the digital infrastructure necessary to enable SRSD 2020 to be hosted and presented virtually due to the COVID-19 pandemic.
 
@@ -721,7 +744,7 @@ Consulting with USCB Advancement Dept. / STAMATS on USCB Website Design and Usab
 
 Graphic Designer, Promotional Brochure for USCB Studio Art Program, 2012.
 
-Computational Science program representative, USCB Fall/Spring Campus Day, 2012—.
+Program representative, USCB recruitment events (Fall/Spring Campus Day, Open House, and Accepted Students Day), 2012—. Initially represented Computational Science and, in recent years, primarily the B.S. and M.S. in Computational Science and the B.S. in Information Science and Technology.
 
 USCB Fall Advising Orientation for new Computational Science students, 2012 & 2014.
 
@@ -760,6 +783,12 @@ Discussion Moderator for "The Academy is Not the Only Option" Career Workshop, P
 Judge for 23rd Annual Graduate Exhibition (Poster Option), Penn State University, 2008.
 
 ## Service Activities – Academic / Professional Community:
+
+Technical and Editorial Reviewer, Book, Java How to Program: An Objects-Natural Approach, 12th Edition, Pearson, 2024.
+
+Panel Moderator for 14th USA India Business Summit (UIBS) / 29th Georgia Tech Global Business Forum, Session on Cybersecurity and Corporate Technology Strategy, Innovation, and Transformation, Georgia Institute of Technology, Atlanta, GA, February 16, 2024.
+
+Panel Moderator for 14th USA India Business Summit (UIBS) / 29th Georgia Tech Global Business Forum, Session on Global Transformational Trends in Emerging Technologies, Georgia Institute of Technology, Atlanta, GA, February 15, 2024.
 
 External Reviewer, proposed PhD in Applied Computing program, Georgia Southern University, February 2023.
 
@@ -839,7 +868,7 @@ Reviewer, Student Research Papers (Math & Science), 2016 South Carolina Junior A
 
 Co-Developer/Designer (with K. Calderon and N. Smith, USCB Computational Science Students and ACM@USCB Members), Bluffton Buddy \- Official Tourism App for Town of Bluffton, SC (2016). Available on iOS app store at [https://itunes.apple.com/us/app/bluffton-buddy/id1128490467](https://itunes.apple.com/us/app/bluffton-buddy/id1128490467) and on Google Play at [https://play.google.com/store/apps/details?id=com.tb.tb308](https://play.google.com/store/apps/details?id=com.tb.tb308); \[News releases available online at [http://www.islandpacket.com/news/business/technology/article92191877.html](http://www.islandpacket.com/news/business/technology/article92191877.html),  [http://schumanities.org/news/bluffton-buddy-app/](http://schumanities.org/news/bluffton-buddy-app/) , and [http://www.blufftontoday.com/bluffton-opinion/2016-07-24/app-provides-journey-through-blufftons-history](http://www.blufftontoday.com/bluffton-opinion/2016-07-24/app-provides-journey-through-blufftons-history).\]
 
-USCB *de facto* liaison to Beaufort Digital Corridor (extension of Charleston Digital Corridor), 2016—.
+Collaborator and Community Partner, Beaufort Digital Corridor, 2016—. \[Activities have included instructional programming, community outreach, promotion of technology education initiatives, and development of an augmented reality prototype to promote the organization.\]
 
 Invited Judge for Student Video Game Projects, STEMposium, Bolden Elementary and Middle School, 2016.
 
